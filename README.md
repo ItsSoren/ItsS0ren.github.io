@@ -1,6 +1,6 @@
 # SN@KE — Ancien export TurboWarp
 
-![Statut : Archive proposée, dépôt non archivé](https://img.shields.io/badge/Statut-Archive%20propos%C3%A9e%2C%20d%C3%A9p%C3%B4t%20non%20archiv%C3%A9-596780)
+![Statut : Archive historique](https://img.shields.io/badge/Statut-Archive%20historique-596780)
 ![Contribution : à préciser](https://img.shields.io/badge/Contribution-%C3%A0%20pr%C3%A9ciser-a78bfa)
 
 Un export autonome de SN@KE et un README. Ce dépôt avec un zéro ne constitue pas le site principal ItsSoren.github.io et n’est pas un doublon exact de l’export SN@KE actuel.
@@ -15,7 +15,7 @@ Le site personnel principal vient du dépôt [ItsSoren.github.io](https://github
 
 ## Conservation
 
-Cet export diffère du fichier actuel [`games/snake/index.html`](https://github.com/ItsSoren/ItsSoren.github.io/blob/main/games/snake/index.html) : ce n’est pas un doublon exact. Archiver le dépôt est une proposition ; aucune suppression ni activation de Pages n’est faite ici. Garder l’export jusqu’à décision sur sa valeur historique ou la possibilité d’en récupérer une version utile.
+Cet export diffère du fichier actuel [`games/snake/index.html`](https://github.com/ItsSoren/ItsSoren.github.io/blob/main/games/snake/index.html) : ce n’est pas un doublon exact. L’archivage du dépôt a été validé par Sören le 5 décembre 2026 et doit être appliqué après fusion de cette documentation. L’export est conservé comme version historique, notamment pour une éventuelle restauration. Aucune suppression ni activation de Pages n’est effectuée.
 
 ## Prévisualisation
 
